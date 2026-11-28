@@ -2,7 +2,7 @@
  "document": "Lab_Manual_R20A6683_Deep_Learning_Year-IV_Semester-I.pdf",
  "results_file": "results_lab_groq.json",
  "model": "openai/gpt-oss-20b",
- "grader": "Claude, against ground_truth and the document text",
+ "basis": "answers compared with the ground truth and the document text",
  "scale": "c correct, p partly correct, w wrong, r correctly refused",
  "grades": [
   {
