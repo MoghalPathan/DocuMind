@@ -38,5 +38,5 @@ web/src/indexx.css
 README0.mdweb/src/site/Legal[0-9].jsx
 
 
-eval/grades_yolo_groq.json
-eval/grades_uav_groq.json
+eval/results_yolo_groq.json
+eval/results_uav_groq.json
