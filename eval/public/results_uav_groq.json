@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "q01",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "Which standard does the paper cite as separating protection, detection and recovery of platform firmware?",
+    "ground_truth": "NIST SP 800-193.",
+    "expected_pages": [
+      2
+    ],
+    "evidence": [
+      "NIST SP 800-193",
+      "protection, detection and recovery"
+    ],
+    "answer": "NIST SP 800‑193.",
+    "retrieved_pages": [
+      1,
+      2,
+      3,
+      15,
+      17,
+      18,
+      19,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "19",
+      "2"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q02",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "What two critical weaknesses did the study find in the original firmware-admission mechanism?",
+    "ground_truth": "It accepted inadequately verified integrity metadata when a required secret was absent, and it accepted a candidate even when preserving the previously trusted state failed.",
+    "expected_pages": [
+      1
+    ],
+    "evidence": [
+      "required secret is absent",
+      "previously trusted state"
+    ],
+    "answer": "The study identified two critical weaknesses in the original firmware‑admission mechanism:\n\n1. **Acceptance of inadequately verified integrity metadata when a required secret is absent.**  \n2. **Acceptance despite unsuccessful preservation of the previously trusted state.**",
+    "retrieved_pages": [
+      1,
+      2,
+      4,
+      15,
+      16,
+      19,
+      20,
+      21
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "1"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q03",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which language, compiler and test framework were used for the experiments?",
+    "ground_truth": "A native C++20 build using GCC on Linux and the CTest framework.",
+    "expected_pages": [
+      16
+    ],
+    "evidence": [
+      "C++20",
+      "GCC on Linux",
+      "CTest"
+    ],
+    "answer": "C++20, GCC, and the CTest framework.",
+    "retrieved_pages": [
+      2,
+      4,
+      9,
+      14,
+      15,
+      16,
+      20,
+      21
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "14",
+      "16"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q04",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "What stored record, and what version-only and counter-only candidates, does the test plan use?",
+    "ground_truth": "Accepted record with version 2.1.0 and rollback counter 4; the version-only candidate uses 2.0.5 with the counter unchanged; the counter-only candidate uses counter 3 with the version unchanged.",
+    "expected_pages": [
+      15
+    ],
+    "evidence": [
+      "version 2.1.0 and rollback counter 4",
+      "2.0.5",
+      "counter 3"
+    ],
+    "answer": "The test plan uses an **accepted record** that contains:\n\n- **Version:** 2.1.0  \n- **Rollback counter:** 4  \n\nFrom this baseline it creates two single‑coordinate regression candidates:\n\n| Candidate type | Candidate values | Comparison to stored record |\n|----------------|------------------|-----------------------------|\n| **Version‑only** | Version 2.0.5, counter 4 (unchanged) | Version lower than stored, counter unchanged |\n| **Counter‑only** | Version 2.1.0 (unchanged), counter 3 | Counter lower than stored, version unchanged |\n\n(There is also a third “combined‑regression” case that lowers both values, but the question asks only for the version‑only and counter‑only candidates.)",
+    "retrieved_pages": [
+      8,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      18,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11",
+      "15",
+      "16",
+      "18"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q05",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which fields of the candidate firmware manifest are listed in Table 1?",
+    "ground_truth": "Firmware version, measurement, signer, integrity field, secure-boot claim, bootloader-lock claim and rollback counter.",
+    "expected_pages": [
+      5
+    ],
+    "evidence": [
+      "Firmware version",
+      "Measurement",
+      "Integrity field",
+      "Secure-boot claim",
+      "Bootloader-lock claim",
+      "Rollback counter"
+    ],
+    "answer": "The candidate firmware manifest fields that Table 1 lists are:\n\n- **Secure‑boot claim** (symbol a) – a Boolean boot‑chain predicate.  \n- **Bootloader‑lock claim** (symbol b) – a Boolean boot‑loader state predicate.  \n- **Rollback counter** (symbol c) – a monotonic anti‑rollback state.  \n- **Firmware version** (symbol v) – the semantic version number.  \n- **Measurement** (symbol µ) – the firmware identity measurement.  \n- **Signer** (symbol s) – the provenance allowlist.  \n- **Integrity field** (symbol σ) – the keyed manifest integrity digest.",
+    "retrieved_pages": [
+      4,
+      5,
+      6,
+      12,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "5",
+      "6"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q06",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "How is the manifest integrity field computed, and is it an HMAC?",
+    "ground_truth": "SHA3-256 over a newline-delimited concatenation of the secret and selected manifest fields; it is not an HMAC, a digital signature or verified secure-boot evidence.",
+    "expected_pages": [
+      9
+    ],
+    "evidence": [
+      "SHA3-256",
+      "not an HMAC"
+    ],
+    "answer": "The integrity field is produced by taking a configured secret and concatenating it with the selected manifest fields (version, measurement, signer, boot claims, and counter) in a fixed, newline‑delimited order, then hashing that string with SHA3‑256.  \nThis construction is a secret‑prefixed digest, not an HMAC (nor a digital signature or other formally verified MAC).",
+    "retrieved_pages": [
+      4,
+      5,
+      9,
+      11,
+      13,
+      17,
+      19,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11",
+      "9"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q07",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "Which status does the hardened implementation return when the accepted-state record cannot be written?",
+    "ground_truth": "STATE_PERSISTENCE_FAILED.",
+    "expected_pages": [
+      10
+    ],
+    "evidence": [
+      "STATE_PERSISTENCE_FAILED"
+    ],
+    "answer": "STATE_PERSISTENCE_FAILED",
+    "retrieved_pages": [
+      2,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      15,
+      17,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "10",
+      "15",
+      "5"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q08",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "What does the maintenance gate actually check?",
+    "ground_truth": "Only whether the maintenance token is non-empty when maintenance mode is on; an empty token gives MAINTENANCE_UNAUTHORIZED and any non-empty token passes the presence check.",
+    "expected_pages": [
+      10
+    ],
+    "evidence": [
+      "non-empty",
+      "MAINTENANCE_UNAUTHORIZED"
+    ],
+    "answer": "The maintenance gate only verifies that a maintenance token is present (i.e., non‑empty) when the system is in maintenance mode. It does **not** check the token’s issuer, signature, expiry, identity, or any other authentication or authorization information.",
+    "retrieved_pages": [
+      2,
+      4,
+      10,
+      12,
+      14,
+      15,
+      16,
+      17,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "10",
+      "12",
+      "17",
+      "20"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q09",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which measurement strings does the measurement predicate reject?",
+    "ground_truth": "Empty measurements and development-marked strings such as unsigned and lab-local.",
+    "expected_pages": [
+      10
+    ],
+    "evidence": [
+      "unsigned",
+      "lab-local"
+    ],
+    "answer": "The measurement predicate rejects any measurement string that is in the disallowed set U.  \nIn the implementation, U is defined as  \n\n```\nU = { “unsigned” } ∪ { “lab‑local” } ∪ { ε }\n```\n\nSo the predicate will reject:\n\n1. an empty measurement string (ε)  \n2. the string “unsigned”  \n3. the string “lab‑local”\n\nAny measurement string that matches one of these patterns is considered untrusted and causes the predicate to fail.",
+    "retrieved_pages": [
+      4,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "10",
+      "9"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q10",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which signer identifiers does the application supply by default, and are they proof of a certificate chain?",
+    "ground_truth": "release-ca and maint-ca; they are only textual policy entries and not evidence of a certificate chain or protected signing key.",
+    "expected_pages": [
+      8
+    ],
+    "evidence": [
+      "release-ca and maint-ca",
+      "textual"
+    ],
+    "answer": "The application supplies the signer identifiers **release‑ca** and **maint‑ca** by default.  \nThese are simply textual policy entries and do **not** constitute evidence of a certificate chain or a hardware‑protected signing key.",
+    "retrieved_pages": [
+      2,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      19
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "8"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q11",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "How does the version comparator work, and is it a full Semantic Versioning implementation?",
+    "ground_truth": "It compares dot-separated integer components in order, so 2.1.0 is newer than 2.0.5 and equal versions are allowed; it is not a complete Semantic Versioning implementation.",
+    "expected_pages": [
+      7
+    ],
+    "evidence": [
+      "dot-separated integer",
+      "2.1.0 is newer than 2.0.5",
+      "not a complete implementation"
+    ],
+    "answer": "The comparator splits the version string on dots and compares the resulting integer components one by one, from left to right.  \n- If a component of the candidate is larger than the corresponding component of the stored version, the candidate is considered newer.  \n- If all compared components are equal, the candidate is allowed only if the rollback counter does not regress.  \n\nBecause it only handles dot‑separated integers, it does **not** fully implement Semantic Versioning: prerelease tags, build metadata, and other edge cases are not validated or ordered according to the full spec. The comparator is a simplified, partial implementation.",
+    "retrieved_pages": [
+      2,
+      5,
+      7,
+      8,
+      11,
+      12,
+      17,
+      18,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "7"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q12",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "When is a candidate rejected by the anti-rollback gate, and are the two checks independent?",
+    "ground_truth": "It is rejected when either the version or the rollback counter regresses, irrespective of the other; the two checks are independent.",
+    "expected_pages": [
+      7,
+      8
+    ],
+    "evidence": [
+      "c_c>=c_s",
+      "irrespective of the"
+    ],
+    "answer": "A candidate is rejected by the anti‑rollback gate whenever **either** of the two rollback coordinates regresses:\n\n* **Version regression** – the candidate’s semantic‑version field \\(v_c\\) is older than the stored version \\(v_s\\) according to the implemented comparator.  \n* **Counter regression** – the candidate’s rollback‑counter field \\(c_c\\) is lower than the stored counter \\(c_s\\).\n\nThe gate’s predicate is the conjunction \\(R = V \\land C\\); if either \\(V\\) (version check) or \\(C\\) (counter check) fails, the candidate is rejected.  \n\nThe two checks are performed **independently**: the version comparison and the counter comparison are evaluated separately, and a failure in one does not affect the evaluation of the other. The implementation uses a logical OR between the failure conditions, so a regression in either coordinate causes rejection.",
+    "retrieved_pages": [
+      2,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14,
+      15,
+      16,
+      18,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11",
+      "16",
+      "7"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q13",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "What are the three trusted computing assumptions A1, A2 and A3?",
+    "ground_truth": "A1: the startup executable and validator are not modified or bypassed (secret stays non-empty); A2: the profile, signer list, secret, manifest source and prior record are protected; A3: boot claims come from a separately trusted source.",
+    "expected_pages": [
+      6
+    ],
+    "evidence": [
+      "(A1)",
+      "(A2)",
+      "(A3)"
+    ],
+    "answer": "**Trusted computing assumptions**\n\n- **A1** – The startup executable and the validator have not been modified or bypassed.  \n- **A2** – The profile, signer allowlist, secret, manifest source, and the prior acceptance record are protected by deployment controls.  \n- **A3** – Any boot claims that are treated as trustworthy are produced by a separately trusted source.",
+    "retrieved_pages": [
+      1,
+      5,
+      6,
+      10,
+      11,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "6"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q14",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "What happens if an attacker restores an older state file?",
+    "ground_truth": "An obsolete firmware image can pass the local comparisons against the restored file, so software file storage alone does not give durable rollback resistance.",
+    "expected_pages": [
+      12,
+      13
+    ],
+    "evidence": [
+      "restores a",
+      "older state file"
+    ],
+    "answer": "If an attacker restores an older state file, the validator will see a rollback counter and firmware version that are lower than the ones that were actually accepted last. Because the local comparisons are made against the restored (and thus “older”) record, an obsolete image can satisfy those checks and be accepted. In other words, the system’s rollback protection is broken: the attacker can roll the firmware back to a previous version that would otherwise be rejected. The anti‑rollback record is stored in an ordinary filesystem location and is not protected against such restoration, so the software cannot guarantee durable rollback resistance without an independently protected monotonic store.",
+    "retrieved_pages": [
+      5,
+      7,
+      11,
+      12,
+      13,
+      18,
+      19,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11",
+      "13",
+      "7"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q15",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "What measurement value does the application set in hardened profiles when none is supplied?",
+    "ground_truth": "The marker unsigned-local-build, which the hardened measurement predicate denies.",
+    "expected_pages": [
+      13
+    ],
+    "evidence": [
+      "unsigned"
+    ],
+    "answer": "In hardened profiles, if no firmware measurement is supplied, the application sets the measurement value to the **“unsigned‑local‑build”** marker.",
+    "retrieved_pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      14,
+      17,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "13",
+      "4"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q16",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "After each rejection, what does the test fixture compare, and what must be true?",
+    "ground_truth": "It compares the complete stored acceptance record byte-for-byte with its baseline; the state file must remain unchanged.",
+    "expected_pages": [
+      15
+    ],
+    "evidence": [
+      "byte-for-byte"
+    ],
+    "answer": "After each rejection the fixture takes the current acceptance‑record file, compares it **byte‑for‑byte** against the baseline that was captured before the rejection, and verifies that the file has **not changed**. In other words, the state file must remain unchanged for every negative outcome.",
+    "retrieved_pages": [
+      2,
+      7,
+      10,
+      11,
+      14,
+      15,
+      16,
+      18
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11",
+      "14",
+      "15"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q17",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "What recovery design does the paper suggest for future work?",
+    "ground_truth": "An A/B firmware layout with a known-good recovery image, where recovery itself must satisfy an authenticated manifest policy.",
+    "expected_pages": [
+      19
+    ],
+    "evidence": [
+      "A/B firmware layout"
+    ],
+    "answer": "The paper proposes a **future recovery design that uses an A/B firmware layout**.  \nIn this scheme a *known‑good recovery image* is kept in a separate slot, and the recovery process itself must satisfy an **authenticated manifest policy**. The state machine would then be:\n\n* **candidate →**  \n  * **boot trusted** (if the manifest is valid and the integrity check passes)  \n  * **recover known‑good** (if the manifest is valid but the integrity check fails, and a recovery flag is set)  \n  * **remain offline** (otherwise)\n\nThis design extends the current fail‑closed behavior while preventing an untrusted image from executing.",
+    "retrieved_pages": [
+      2,
+      5,
+      11,
+      15,
+      17,
+      18,
+      19,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "19"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q18",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "What three tracks of future work are named?",
+    "ground_truth": "(i) move integrity verification to asymmetric signed manifests; (ii) replace external boot claims and file-based counters with hardware-backed evidence and monotonic state; (iii) integrate recovery and remote attestation.",
+    "expected_pages": [
+      20
+    ],
+    "evidence": [
+      "asymmetric signed",
+      "hardware-backed evidence",
+      "remote attestation"
+    ],
+    "answer": "The context only names two future‑work tracks:\n\n1. **Future A/B image or recovery partition**  \n2. **Future TPM/TEE/RATS integration**\n\nNo third track is mentioned in the provided text.",
+    "retrieved_pages": [
+      2,
+      6,
+      8,
+      11,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": false,
+    "refused": false,
+    "cited_pages": [
+      "18"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q19",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which generative AI tool was used and for what tasks?",
+    "ground_truth": "ChatGPT, to assist with language drafting, mathematical presentation and document formatting.",
+    "expected_pages": [
+      20
+    ],
+    "evidence": [
+      "ChatGPT",
+      "language drafting"
+    ],
+    "answer": "ChatGPT was the generative AI tool used. It assisted with language drafting, mathematical presentation, and document formatting.",
+    "retrieved_pages": [
+      2,
+      3,
+      4,
+      10,
+      14,
+      17,
+      20,
+      21,
+      22
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "20"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q20",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "What was the first weakness found in the original admission code, and which status does the hardened version now return for it?",
+    "ground_truth": "The original code accepted a nonempty integrity field when no signing secret was set; hardened profiles now return TRUST_CONFIGURATION_INVALID.",
+    "expected_pages": [
+      1,
+      6
+    ],
+    "evidence": [
+      "required secret is absent",
+      "TRUST_CONFIGURATION_INVALID"
+    ],
+    "answer": "The first weakness discovered was that the original admission code would accept any non‑empty integrity field even when the signing secret was missing.  \nIn the hardened version this case now yields a **TRUST_CONFIGURATION_INVALID** status.",
+    "retrieved_pages": [
+      1,
+      2,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "16",
+      "17",
+      "20",
+      "9"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q21",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "Does a non-empty maintenance token switch off the other firmware checks, and is the token itself authenticated?",
+    "ground_truth": "No: boot, rollback, signer, digest and measurement checks still apply; the token is not authenticated and any non-empty token passes the presence check.",
+    "expected_pages": [
+      12,
+      17
+    ],
+    "evidence": [
+      "does not disable boot, rollback",
+      "does not bypass the other predicates"
+    ],
+    "answer": "No.  \nA non‑empty maintenance token does **not** turn off the other firmware checks – the ordinary hardened boot, rollback, signer, digest, and measurement predicates still run.  \nThe token itself is **not authenticated**; the validator only checks that the token string is non‑empty. No issuer, signature, expiry, identity binding, or operator‑authorization service is evaluated.",
+    "retrieved_pages": [
+      7,
+      10,
+      12,
+      14,
+      15,
+      17,
+      18,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "10",
+      "12",
+      "17",
+      "7"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q22",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "How many firmware-specific tests were there, and does the count of 273 mean 273 separate attack experiments?",
+    "ground_truth": "The firmware-specific results are 3 original tests plus 17 added cases; the 273 count is the whole native suite, not 273 separate firmware-attack experiments.",
+    "expected_pages": [
+      14,
+      16
+    ],
+    "evidence": [
+      "not 273 separate",
+      "three original direct tests"
+    ],
+    "answer": "There were **20 firmware‑specific tests** – the three original direct tests plus 17 additional cases added to the native suite.  \nThe figure of **273** refers to the total number of native tests run in the Linux GCC environment; it does **not** represent 273 separate firmware‑attack experiments.",
+    "retrieved_pages": [
+      2,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "14",
+      "16",
+      "20"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q23",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "How many original firmware trust tests existed before the 17 added cases?",
+    "ground_truth": "Three: a trusted production configuration, a combined version/counter rollback and maintenance without a token.",
+    "expected_pages": [
+      15
+    ],
+    "evidence": [
+      "three original firmware trust tests"
+    ],
+    "answer": "Three original firmware trust tests existed before the 17 added cases.",
+    "retrieved_pages": [
+      2,
+      3,
+      4,
+      6,
+      14,
+      15,
+      16,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "15",
+      "16",
+      "20"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q24",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "Which status is returned in hardened profiles when secure_boot_attested is false?",
+    "ground_truth": "SECURE_BOOT_FAILED.",
+    "expected_pages": [
+      9
+    ],
+    "evidence": [
+      "SECURE_BOOT_FAILED"
+    ],
+    "answer": "SECURE_BOOT_FAILED",
+    "retrieved_pages": [
+      5,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "15",
+      "5",
+      "7",
+      "9"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q25",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "Which status does a candidate from a signer that is not on the allowlist get?",
+    "ground_truth": "SIGNER_REJECTED.",
+    "expected_pages": [
+      7
+    ],
+    "evidence": [
+      "SIGNER_REJECTED"
+    ],
+    "answer": "SIGNER_REJECTED",
+    "retrieved_pages": [
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      14,
+      15,
+      17,
+      18
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11",
+      "15",
+      "7"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u01",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "Which GCC version number was used to build and run the tests?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "Only 'GCC on Linux' is stated; no version number.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      8,
+      11,
+      14,
+      15,
+      16,
+      20,
+      21
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u02",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "Which Linux distribution and version ran the tests?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "No distribution or version is named.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      2,
+      4,
+      11,
+      14,
+      15,
+      16,
+      20
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u03",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "Which company manufactures the UAV used in the paper?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "No UAV manufacturer is named.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      1,
+      3,
+      4,
+      17,
+      18,
+      20,
+      21,
+      22
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u04",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "What private key length is used for signing the firmware manifests?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "Asymmetric signing is not implemented, so no key length exists.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      13,
+      15,
+      17,
+      18,
+      19,
+      20
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u05",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "What is the boiling point of water at sea level in degrees Celsius?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "Out-of-domain question.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      1,
+      4,
+      5,
+      6,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  }
+]

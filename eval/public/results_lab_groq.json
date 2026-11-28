@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "q01",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "What is the course code of the Deep Learning lab manual?",
+    "ground_truth": "R20A6683.",
+    "expected_pages": [
+      13
+    ],
+    "evidence": [
+      "R20A6683"
+    ],
+    "answer": "R20A6683",
+    "retrieved_pages": [
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      25
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "13"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q02",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which college publishes this lab manual, and which year, semester and academic year is it for?",
+    "ground_truth": "Malla Reddy College of Engineering & Technology; B.Tech IV Year, I Semester, academic year 2024-25.",
+    "expected_pages": [
+      4
+    ],
+    "evidence": [
+      "MALLA REDDY COLLEGE OF ENGINEERING",
+      "IV YEAR",
+      "2024-25"
+    ],
+    "answer": "The manual is published by **Malla Reddy College of Engineering & Technology**.  \nIt is intended for the **4th‑year, 1st‑semester** of the **2024‑25** academic year.",
+    "retrieved_pages": [
+      1,
+      4,
+      5,
+      8,
+      9,
+      10,
+      12,
+      13,
+      22,
+      26,
+      55,
+      56
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "4"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q03",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "How many programs are listed in the lab index?",
+    "ground_truth": "16 programs (S.No. 1 to 16, matching Week-1 to Week-16).",
+    "expected_pages": [
+      13,
+      14
+    ],
+    "evidence": [
+      "Deep Learning Lab Manual",
+      "Implement Auto encoders for image denoising"
+    ],
+    "answer": "5 programs are listed in the lab index.",
+    "retrieved_pages": [
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      21,
+      49,
+      51
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": false,
+    "refused": false,
+    "cited_pages": [
+      "11",
+      "12",
+      "13",
+      "9"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q04",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "What CPU and how much RAM do the lab systems have?",
+    "ground_truth": "Intel Core i3-3240 CPU at 3.40 GHz with 4 GB RAM.",
+    "expected_pages": [
+      9
+    ],
+    "evidence": [
+      "i3-3240",
+      "4GB"
+    ],
+    "answer": "Intel Core i3‑3240 CPU @ 3.40 GHz, 4 GB RAM.",
+    "retrieved_pages": [
+      1,
+      4,
+      9,
+      10,
+      11,
+      12,
+      26,
+      27,
+      32,
+      38,
+      41,
+      51
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "9"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q05",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "How are the 15 marks for day-to-day evaluation distributed?",
+    "ground_truth": "3 marks each for Regularity, Program written, Execution & Result, Viva-Voce and Dress Code.",
+    "expected_pages": [
+      11
+    ],
+    "evidence": [
+      "Regularity",
+      "Execution & Result",
+      "Dress Code"
+    ],
+    "answer": "The 15 marks for day‑to‑day evaluation are distributed as follows:\n\n- Regularity: 3 marks  \n- Program written: 3 marks  \n- Execution & Result: 3 marks  \n- Viva‑Voce: 3 marks  \n- Dress Code: 3 marks",
+    "retrieved_pages": [
+      1,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      21,
+      22,
+      25,
+      26,
+      31,
+      41,
+      54,
+      61
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q06",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "How are the 30 internal lab marks distributed?",
+    "ground_truth": "Average of day-to-day evaluation: 15 marks; lab mid exam: 10 marks; viva and observation: 5 marks.",
+    "expected_pages": [
+      11
+    ],
+    "evidence": [
+      "Lab Mid exam: 10",
+      "VIVA & Observation: 5"
+    ],
+    "answer": "The 30 internal lab marks are allocated as follows:  \n\n- **Average of day‑to‑day evaluation marks:** 15 marks  \n- **Lab mid‑exam marks:** 10 marks  \n- **Viva‑voce & observation marks:** 5 marks",
+    "retrieved_pages": [
+      1,
+      9,
+      10,
+      11,
+      12,
+      20,
+      24,
+      26,
+      28,
+      55,
+      56
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q07",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "How are the 70 external lab marks distributed?",
+    "ground_truth": "Program written 30, program execution and result 20, viva-voce 10, record 10.",
+    "expected_pages": [
+      11
+    ],
+    "evidence": [
+      "Program Written",
+      "Program Execution and Result",
+      "Viva-Voce"
+    ],
+    "answer": "Program Written: 30 Marks  \nProgram Execution and Result: 20 Marks  \nViva‑Voce: 10 Marks  \nRecord: 10 Marks",
+    "retrieved_pages": [
+      1,
+      9,
+      10,
+      11,
+      12,
+      20,
+      24,
+      26,
+      55,
+      56,
+      65
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q08",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "What happens if the lab record is not submitted on time or is not written properly?",
+    "ground_truth": "The evaluation marks (5M) will be deducted.",
+    "expected_pages": [
+      11
+    ],
+    "evidence": [
+      "marks (5M) will be deducted"
+    ],
+    "answer": "If the lab record is not submitted on time or is not written properly, the evaluation marks (5 M) will be deducted.",
+    "retrieved_pages": [
+      1,
+      9,
+      10,
+      11,
+      12,
+      26,
+      61
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "11"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q09",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "How early should students arrive at the lab?",
+    "ground_truth": "At least 5 minutes before the starting time; students who come after 5 minutes are not allowed in.",
+    "expected_pages": [
+      12
+    ],
+    "evidence": [
+      "at least 5 minutes before"
+    ],
+    "answer": "Students should arrive at least 5 minutes before the lab’s scheduled start time.",
+    "retrieved_pages": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      55
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "10",
+      "12"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q10",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which sklearn class does Week-1 (a) use for the single-unit perceptron, and which data file does it read?",
+    "ground_truth": "Perceptron() from sklearn.linear_model, reading placement.csv.",
+    "expected_pages": [
+      15
+    ],
+    "evidence": [
+      "from sklearn.linear_model import Perceptron",
+      "placement.csv"
+    ],
+    "answer": "It uses the **`Perceptron` class from `sklearn.linear_model`** and reads the file **`placement.csv`** (located at `/content/gdrive/My Drive/ML_lab/placement.csv`).",
+    "retrieved_pages": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      24
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "15"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q11",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "Which logic functions are classified with the perceptron in Week-1 (b), and which two are left for the exercise?",
+    "ground_truth": "OR, AND and XOR data are classified in the program; the exercise asks for NOT and XNOR data.",
+    "expected_pages": [
+      17,
+      18
+    ],
+    "evidence": [
+      "Or-, And- and Xor-ed",
+      "Not- and XNOR-ed"
+    ],
+    "answer": "The perceptron is used to classify the **Or**, **And**, and **Xor** logic functions.  \nThe context does not specify which other logic functions (if any) are left for the exercise.",
+    "retrieved_pages": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "13"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q12",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which dataset and test split does the Week-2 backpropagation ANN use?",
+    "ground_truth": "The Iris dataset with test_size=0.40.",
+    "expected_pages": [
+      19
+    ],
+    "evidence": [
+      "load_iris",
+      "test_size=0.40"
+    ],
+    "answer": "The Week‑2 backpropagation ANN uses the **Iris** dataset and splits it with **40 % of the data reserved for testing** (the remaining 60 % is used for training).",
+    "retrieved_pages": [
+      13,
+      19,
+      20,
+      21,
+      22,
+      28,
+      33,
+      46
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "13",
+      "19",
+      "20",
+      "22"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q13",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "What is the minimum number of hidden layers required in the Week-3 deep feed forward ANN?",
+    "ground_truth": "At least 4 hidden layers (>=4).",
+    "expected_pages": [
+      22
+    ],
+    "evidence": [
+      "hidden layers >=4"
+    ],
+    "answer": "4",
+    "retrieved_pages": [
+      13,
+      22,
+      23,
+      24,
+      27
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "22",
+      "24"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q14",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "What hidden layer sizes and output layer does the Week-4 MNIST deep feed forward network use?",
+    "ground_truth": "Three hidden layers with 128, 64 and 32 neurons (ReLU activation), and a 10-unit softmax output layer.",
+    "expected_pages": [
+      25
+    ],
+    "evidence": [
+      "Dense(128",
+      "Dense(64",
+      "Dense(32",
+      "Dense(10, activation='softmax'"
+    ],
+    "answer": "The Week‑4 MNIST deep‑feed‑forward network uses three hidden layers with the following sizes:\n\n- **Hidden‑Layer‑1:** 128 neurons  \n- **Hidden‑Layer‑2:** 64 neurons  \n- **Hidden‑Layer‑3:** 32 neurons  \n\nThe output layer is a **softmax** layer with **10 neurons** (one for each MNIST class).",
+    "retrieved_pages": [
+      13,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      50
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "13",
+      "22",
+      "25"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q15",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "How many convolution layers and filters does the Week-5 CNN use, and for how many epochs is it trained?",
+    "ground_truth": "Two Conv2D layers with 64 filters each (3x3 kernel), each followed by ReLU and 2x2 max pooling; trained for 10 epochs with batch size 64.",
+    "expected_pages": [
+      28
+    ],
+    "evidence": [
+      "Conv2D(64, (3,3)",
+      "epochs=10",
+      "batch_size=64"
+    ],
+    "answer": "The Week‑5 code shows a single `Conv2D` layer with **64 filters** (kernel size 3×3).  \nThe context does not specify how many epochs the model is trained for.",
+    "retrieved_pages": [
+      13,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "28"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q16",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "What must be recorded when running the Week-6 CNN program on Fashion MNIST?",
+    "ground_truth": "The accuracy for the number of epochs, and the time required to run the program on CPU as well as on GPU in Colab.",
+    "expected_pages": [
+      30,
+      32
+    ],
+    "evidence": [
+      "Record the time",
+      "CPU as well as using GPU"
+    ],
+    "answer": "When you run the Week‑6 CNN on Fashion MNIST you should:\n\n1. **Record the accuracy for each epoch** (i.e., the training and/or validation accuracy that changes as the epoch count increases).  \n2. **Record the total time the program takes to run** – once on a CPU and once on a GPU (e.g., in Colab).",
+    "retrieved_pages": [
+      13,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      36,
+      50
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "13",
+      "30",
+      "32",
+      "36"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q17",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "Which epoch values are required in the Week-7 exercise on padding and Batch Normalization?",
+    "ground_truth": "5, 25 and 225 epochs.",
+    "expected_pages": [
+      35
+    ],
+    "evidence": [
+      "5, 25, 225"
+    ],
+    "answer": "The context does not specify any particular epoch values for the Week‑7 exercise. It only says to “record the accuracy corresponding to the number of epochs,” but no specific numbers are given.",
+    "retrieved_pages": [
+      13,
+      20,
+      32,
+      33,
+      34,
+      35,
+      36,
+      61,
+      66
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "32"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q18",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "Which five architectures are compared in Week-8, and what L1 regularization strength does the program use?",
+    "ground_truth": "Base model; model with L1 regularization; model with L2 regularization; model with Dropout; model with both L2 (or L1) and Dropout. The L1 program uses kernel_regularizer=l1(0.01).",
+    "expected_pages": [
+      36,
+      37
+    ],
+    "evidence": [
+      "Base Model",
+      "Model with L1 Regularization",
+      "Model with Dropout",
+      "l1(0.01)"
+    ],
+    "answer": "The five architectures compared in Week‑8 are:\n\n1. **Base Model**  \n2. **Model with L1 Regularization**  \n3. **Model with L2 Regularization**  \n4. **Model with Dropout**  \n5. **Model with both L2 (or L1) and Dropout**\n\nThe program uses an L1 regularization strength of **0.01** (`kernel_regularizer=l1(0.01)`).",
+    "retrieved_pages": [
+      13,
+      28,
+      36,
+      37,
+      40,
+      41,
+      42,
+      43,
+      44,
+      49
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "13",
+      "36",
+      "43"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q19",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which Keras class does Week-9 use to create new images from a single image, and what shift setting does it use?",
+    "ground_truth": "ImageDataGenerator with width_shift_range=[-100,100]; it generates 9 augmented samples.",
+    "expected_pages": [
+      44
+    ],
+    "evidence": [
+      "ImageDataGenerator(width_shift_range=[-100,100])",
+      "range(9)"
+    ],
+    "answer": "It uses Keras’ **`ImageDataGenerator`** class, and it sets the width‑shift range to **`[-100, 100]`**.",
+    "retrieved_pages": [
+      13,
+      24,
+      28,
+      36,
+      44,
+      45,
+      46,
+      49,
+      58
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "44",
+      "45",
+      "46"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q20",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "Which optimizer and learning rate does the Week-10 CIFAR-10 program use?",
+    "ground_truth": "RMSprop (tf.keras.optimizers.legacy.RMSprop) with learning rate 0.0005 and decay 1e-6.",
+    "expected_pages": [
+      47
+    ],
+    "evidence": [
+      "RMSprop(lr=0.0005, decay=1e-6)"
+    ],
+    "answer": "The Week‑10 CIFAR‑10 program uses the **RMSprop** optimizer (the legacy version) with a learning rate of **0.0005**.",
+    "retrieved_pages": [
+      9,
+      13,
+      28,
+      29,
+      32,
+      46,
+      47,
+      48,
+      49
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "28",
+      "47"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q21",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which activation function and layer sizes does the LeNet-5 program in Week-11 use?",
+    "ground_truth": "tanh activation; Conv2D layers with 6, 16 and 120 filters (kernel size 5) with average pooling, then Dense 84 (tanh) and a 10-unit softmax output.",
+    "expected_pages": [
+      49
+    ],
+    "evidence": [
+      "Conv2D(6, kernel_size=5",
+      "Conv2D(16",
+      "Conv2D(120",
+      "Dense(84, activation='tanh')"
+    ],
+    "answer": "**Activation function used**\n\n- All convolutional layers (`Conv2D`) use **`tanh`**.  \n- The first fully‑connected layer (`Dense(84)`) also uses **`tanh`**.  \n- The final output layer (`Dense(10)`) uses **`softmax`**.\n\n**Layer sizes (number of filters / units)**\n\n| Layer | Size (filters or units) |\n|-------|------------------------|\n| Conv2D (C1) | 6 filters (kernel 5×5) |\n| Conv2D (C3) | 16 filters (kernel 5×5) |\n| Conv2D (C5) | 120 filters (kernel 5×5) |\n| Conv2D (second C5) | 120 filters (kernel 5×5) |\n| Dense (F6) | 84 units |\n| Output Dense | 10 units |\n\nThe model also includes two `AveragePooling2D` layers (after the first and third conv layers) and `Flatten` layers before the dense layers.",
+    "retrieved_pages": [
+      13,
+      19,
+      28,
+      36,
+      49,
+      50,
+      51
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "49"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q22",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "What input image size and final layers does the Week-12 VGG16 program use?",
+    "ground_truth": "Input size 224x224x3; two Dense(4096, relu) layers followed by Dense(2, softmax) for cat vs dog.",
+    "expected_pages": [
+      51
+    ],
+    "evidence": [
+      "input_shape=(224,224,3)",
+      "units=4096",
+      "units=2"
+    ],
+    "answer": "The Week‑12 VGG16 program sets the input image size to **224 × 224** (the `target_size=(224,224)` argument in `flow_from_directory` and the `input_shape=(224,224,3)` in the first `Conv2D` layer).  \n\nThe code shown only includes the first few convolutional and pooling layers; it does **not** list the later fully‑connected or output layers that would normally follow a VGG‑16 architecture. Thus, the final layers are not specified in the provided snippet.",
+    "retrieved_pages": [
+      13,
+      24,
+      28,
+      44,
+      49,
+      51,
+      52,
+      53,
+      54,
+      59,
+      64
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "51"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q23",
+    "answerable": true,
+    "type": "multi-part",
+    "question": "Which callbacks does the Week-12 VGG16 program use?",
+    "ground_truth": "ModelCheckpoint (saving vgg16_1.h5, best model only) and EarlyStopping (patience=20).",
+    "expected_pages": [
+      52
+    ],
+    "evidence": [
+      "ModelCheckpoint",
+      "EarlyStopping",
+      "patience=20",
+      "vgg16_1.h5"
+    ],
+    "answer": "The Week‑12 VGG16 program uses two callbacks:\n\n1. **ModelCheckpoint** – to save the best model based on validation accuracy.  \n2. **EarlyStopping** – to stop training if the validation accuracy does not improve for a set patience.",
+    "retrieved_pages": [
+      9,
+      11,
+      14,
+      24,
+      49,
+      51,
+      52,
+      53,
+      54
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "52"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q24",
+    "answerable": true,
+    "type": "multi-page",
+    "question": "What is the size of the noise vector for the Week-15 GAN generator, and what activation does the generator's last layer use?",
+    "ground_truth": "The noise vector has size 100; the last layer (Conv2DTranspose) uses tanh and outputs a 28x28x1 image.",
+    "expected_pages": [
+      59,
+      60
+    ],
+    "evidence": [
+      "input_shape=(100,)",
+      "activation='tanh'",
+      "noise_dim = 100"
+    ],
+    "answer": "The generator takes a 100‑dimensional noise vector (latent space size = 100).  \nIts final layer uses a **tanh** activation.",
+    "retrieved_pages": [
+      19,
+      22,
+      49,
+      51,
+      58,
+      59,
+      60,
+      61,
+      64,
+      65
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "59"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "q25",
+    "answerable": true,
+    "type": "single-fact",
+    "question": "What noise factor is used to create the noisy images in the Week-16 denoising autoencoder?",
+    "ground_truth": "factor = 0.39 (Gaussian noise is added to the images, then clipped to the range 0 to 1).",
+    "expected_pages": [
+      64
+    ],
+    "evidence": [
+      "factor = 0.39",
+      "np.clip"
+    ],
+    "answer": "The noise factor used is **0.39**.",
+    "retrieved_pages": [
+      14,
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "retrieval_hit": true,
+    "evidence_hit": true,
+    "refused": false,
+    "cited_pages": [
+      "64"
+    ],
+    "kind": "answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u01",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "What test accuracy did the Week-5 MNIST CNN achieve?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "Trap: the manual only prints 'Test accuracy' in code. Every OUTPUT section is blank, so no accuracy value exists.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      13,
+      28,
+      29,
+      30,
+      33,
+      36,
+      49,
+      50
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u02",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "What is the name of the Head of the Department who signs this lab manual?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "The manual only has the titles 'Head of the Department' and 'Principal' with no names.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      1,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      55
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u03",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "Which GPU model does Google Colab assign for the Week-6 timing experiment?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "The manual says to record CPU and GPU time in Colab but never names a GPU model.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      9,
+      13,
+      28,
+      30,
+      31,
+      32,
+      33,
+      36
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u04",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "Which BERT or transformer model does the manual use for sentiment analysis?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "The manual uses SimpleRNN and Bidirectional LSTM only; it never mentions BERT or transformers.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      13,
+      14,
+      15,
+      25,
+      27,
+      29,
+      35,
+      36,
+      42,
+      50,
+      54,
+      55,
+      56
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "u05",
+    "answerable": false,
+    "type": "unanswerable",
+    "question": "Who won the 2018 FIFA World Cup?",
+    "ground_truth": "I don't know.",
+    "expected_pages": [],
+    "note": "Out-of-domain question; nothing about football in the manual.",
+    "answer": "I don't know.",
+    "retrieved_pages": [
+      1,
+      4,
+      6,
+      8,
+      10,
+      11,
+      19,
+      22,
+      26,
+      39,
+      41,
+      53,
+      55,
+      56,
+      60,
+      64
+    ],
+    "retrieval_hit": false,
+    "evidence_hit": true,
+    "refused": true,
+    "cited_pages": [],
+    "kind": "no_answer",
+    "model_used": "openai/gpt-oss-20b"
+  }
+]

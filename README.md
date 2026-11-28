@@ -56,7 +56,7 @@ What still goes wrong:
 
 Gemini flash-lite was graded on the lab manual only, in an earlier round (20 / 25 fully correct). It was not run again.
 
-Files in `eval/`: the questions (`questions.json` for the lab manual, `questions_yolo.json`, `questions_uav.json`), the raw outputs (`results_<doc>_groq.json`) and the grades (`grades_<doc>_groq.json`). The two papers are not stored in the repo; download them from the DOI links above.
+Files in `eval/`: the questions (`questions.json` for the lab manual, `questions_yolo.json`, `questions_uav.json`), the raw outputs (`public/results_<doc>_groq.json`, without the retrieved passages) and the grades (`grades_<doc>_groq.json`). The two papers are not stored in the repo; download them from the DOI links above. `make_public_results.py` creates the public result files.
 
 Run it yourself (Qdrant running, one fixed model, no backup model):
 ```
@@ -64,6 +64,11 @@ python backend/store.py data/<file>.pdf     # once per document
 python eval/run_eval_docs.py yolo_groq --questions eval/questions_yolo.json
 ```
 Set `EVAL_MODEL=gemini` to evaluate Gemini instead of Groq.
+
+## Credits and licence
+The two research papers are used only to test DocuMind. They are not included in this repo, and their text is not republished (the result files have no retrieved passages). Both are licensed CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). The authors have not endorsed this project.
+- Jiang, B., Li, P., Wang, Y., Wu, D., Tian, E., Zhang, H., Huang, L., Zheng, X. ECP-YOLO11n: a lightweight insulator defect detection algorithm. Scientific Reports (2026). https://doi.org/10.1038/s41598-026-77328-5
+- Shagor, M. S. I. Policy-gated firmware trust and anti-rollback resilience for autonomous UAV edge platforms: a software validation study. Scientific Reports (2026). https://doi.org/10.1038/s41598-026-78674-0
 
 ## Run locally
 ```
