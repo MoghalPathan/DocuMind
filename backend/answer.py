@@ -170,7 +170,8 @@ def ask_llm(prompt, model=DEFAULT_MODEL, temperature=0, fallback=True):
         try:
             text = _call_gemini(prompt, temperature) if m == GEMINI_MODEL else _call_groq(prompt, m, temperature)
             return Reply(text, m)
-        except Exception:
+        except Exception as e:
+            print(f"[llm] {m} failed: {type(e).__name__}: {str(e)[:200]}", flush=True)
             _busy_until[m] = time.time() + COOLDOWN_SECONDS
     raise Busy("all models are busy")
 
