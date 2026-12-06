@@ -250,9 +250,9 @@ def _save_cache():
         pass
 
 
-def _cache_key(question, doc):
+def _cache_key(question, doc, model=None):
     q = " ".join(question.lower().split()).rstrip("?. ")
-    return q + "|" + (os.path.basename(doc) if doc else "")
+    return q + "|" + (os.path.basename(doc) if doc else "") + "|" + (model or "")
 
 
 
@@ -269,7 +269,7 @@ def query(body: Question, user=Depends(auth.current_user)):
         }
     # cache only plain questions from users who have no uploads (they only see the shared documents)
     plain = not body.history and not body.regen and not style_note(body.style) and not small_talk(body.question) and not own_sources(uid)
-    key = _cache_key(body.question, body.doc)
+    key = _cache_key(body.question, body.doc, body.model)
     if plain:
         saved = _load_cache().get(key)
         if saved:
@@ -321,7 +321,7 @@ def query_stream(body: Question, user=Depends(auth.current_user)):
             "kind": "chat",
         })
     plain = not body.history and not body.regen and not style_note(body.style) and not small_talk(body.question) and not own_sources(uid)
-    key = _cache_key(body.question, body.doc)
+    key = _cache_key(body.question, body.doc, body.model)
     if plain:
         saved = _load_cache().get(key)
         if saved:

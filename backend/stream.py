@@ -55,7 +55,8 @@ def stream_text(prompt, model, temperature):
                 raise RuntimeError("empty answer")
             yield ("model", m)
             return
-        except Exception:
+        except Exception as e:
+            print(f"[llm] {m} failed: {type(e).__name__}: {str(e)[:200]}", flush=True)
             base._busy_until[m] = time.time() + base.COOLDOWN_SECONDS
             if got:  # failed half way: keep the part we already sent
                 yield ("model", m)
